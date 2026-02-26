@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "skill-mcp-server"
+name = "iflow-mcp_ephemeraldew-skill_mcp"
 version = "0.1.0"
 description = "Turn any AI agent into a specialist - A Model Context Protocol server for modular skills"
 readme = "README.md"
